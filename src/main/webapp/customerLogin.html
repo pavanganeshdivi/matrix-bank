@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Login</title>
+    <link rel="stylesheet" href="./customerLogin.css">
+</head>
+<body>
+    <div id="container">
+        <div id="head">
+            <h1 id="bankname">MATRIX BANK</h1>
+        </div>
+        <div id="scrolling">
+            <marquee direction="left">
+                Welcome To Matrix Bank
+            </marquee>
+        </div>
+        <div id="formwrap">
+            <h1 id="label">Customer Login</h1>
+            <form action="customerlogin">
+                <input type="email" placeholder="Enter Email" name="email"><br>
+                <input type="password" placeholder="Enter Password" name="password"><br>
+                <input type="submit" id="submit">
+            </form>
+            <div class="span">
+                <a href="./userReg.jsp">New Account?</a>
+            </div>
+            <div class="span">
+                <a href="./forgetPassword.jsp" class="a">Forgot Password?</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

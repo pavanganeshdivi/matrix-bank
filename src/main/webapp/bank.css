@@ -1,0 +1,72 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body{
+    width: 100vw;
+    height: 100%;
+    overflow: hidden;
+}
+#container{
+    width: 100vw;
+    height: 100vh;
+    background-image: linear-gradient(white,royalblue);
+}
+#head{
+    width: 100vw;
+    height: 10vh;
+    background-color: blue;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#bankname{
+    font-size: 3vw;
+}
+#scrolling{
+    width: 100vw;
+    height: 5vh;
+    background-color: white;
+}
+marquee{
+    font-size: 2vw;
+    color: blue;
+}
+.ucwrap{
+    width: 20vw;
+    height: 42vh;
+    border: 2px solid blue;
+    border-radius: 5%;
+    box-shadow: royalblue 2px 2px;
+    float: left;
+    position: relative;
+    left: 25vw;
+    top: 15vh;
+}
+#customerwrap{
+    position: relative;
+    left: 35vw;
+}
+.acpng{
+    width: 80%;
+    position: relative;
+    left: 2vw;
+}
+.ucbutton{
+    width: 17vw;
+    height: 5vh;
+    background-color: blue;
+    border-radius: 20px;
+    color: white;
+    position: relative;
+    left: 1.4vw;
+    outline: none;
+    border: none;
+}
+.ucbutton:hover{
+    cursor: pointer;
+    scale: 1.08;
+    transition: all 0.5s ease-in-out;
+}
